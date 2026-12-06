@@ -33,7 +33,7 @@
     "zustand": "^5.0.8"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@chromatic-com/storybook": "^5.0.0",
     "@secretlint/secretlint-rule-no-homedir": "^11.2.5",
     "@secretlint/secretlint-rule-preset-recommend": "^11.2.5",
