@@ -33,7 +33,7 @@
     "zustand": "^5.0.8"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@chromatic-com/storybook": "^5.0.0",
     "@secretlint/secretlint-rule-no-homedir": "^11.2.5",
     "@secretlint/secretlint-rule-preset-recommend": "^11.2.5",
@@ -67,7 +67,7 @@
   "engines": {
     "node": ">=24"
   },
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@10.34.10",
   "pnpm": {
     "overrides": {
       "uuid@<11.1.1": "^11.1.1",
